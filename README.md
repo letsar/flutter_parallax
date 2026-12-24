@@ -1,5 +1,9 @@
 # flutter_parallax
 
+> [!WARNING]
+> **This package is no longer maintained.** It does not receive fixes or updates for new Flutter versions, so please do not use it in a new project. You are welcome to fork it.
+> My maintained packages are listed on [my pub.dev page](https://pub.dev/publishers/romainrastel.com/packages).
+
 A Flutter widget that moves according to a scroll controller.
 
 [![Pub](https://img.shields.io/pub/v/flutter_parallax.svg)](https://pub.dartlang.org/packages/flutter_parallax)
